@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Agenda da Oficina do Zé</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Agenda da Oficina do Zé</h1>
+
+  <table>
+    <tr>
+      <th>Horário</th>
+      <th>Segunda-feira</th>
+      <th>Terça-feira</th>
+      <th>Quarta-feira</th>
+      <th>Quinta-feira</th>
+    </tr>
+    <tr>
+      <td>08:00 - 10:00</td>
+      <td>Troca de óleo - Gol (Sr. João)</td>
+      <td>Alinhamento - Corsa (Sra. Maria)</td>
+      <td class="vago">Vago</td>
+      <!-- rowspan ocupa duas linhas seguidas -->
+      <td rowspan="2">Revisão Completa - Civic (Sra. Bia)</td>
+    </tr>
+    <tr>
+      <td>10:00 - 12:00</td>
+      <td>Revisão Freios - Palio (Sr. Carlos)</td>
+      <td class="vago">Vago</td>
+      <td>Troca de Pneus - Onix (Sra. Ana)</td>
+      <!-- nesta linha NÃO colocamos td para quinta-feira, porque já foi ocupada pelo rowspan -->
+    </tr>
+    <tr>
+      <td>14:00 - 16:00</td>
+      <td class="vago">Vago</td>
+      <td>Diagnóstico Motor - Fiesta (Sr. Pedro)</td>
+      <td class="vago">Vago</td>
+      <td class="vago">Vago</td>
+    </tr>
+  </table>
+</body>
+</html>
